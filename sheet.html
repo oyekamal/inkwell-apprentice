@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><title>Practice pages</title>
+<style>
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; margin: 0; }
+body { font-family: "Atkinson Hyperlegible Next Variable", sans-serif; color: #15182b; background: #fff; }
+.pg { width: 210mm; height: 297mm; padding: 9mm 12mm 7mm; display: flex; flex-direction: column; break-after: page; overflow: hidden; }
+.hd { display: flex; align-items: flex-end; gap: 6mm; border-bottom: .6mm solid #15182b; padding-bottom: 2.2mm; margin-bottom: 4mm; }
+.hd h1 { font: 700 6.4mm/1.1 "Shantell Sans Variable"; flex: 1; } .hd h1 small { font-size: 3.6mm; font-weight: 500; display: block; color: #505b66; margin-bottom: .8mm; }
+.hd div { font-size: 3.3mm; line-height: 1.5; text-align: right; white-space: nowrap; }
+.pg svg { width: 186mm; height: 240mm; overflow: visible; display: block; }
+.ft { margin-top: auto; display: flex; justify-content: space-between; font-size: 3mm; color: #505b66; }
+.cover { justify-content: space-between; padding: 22mm 18mm 16mm; } .cover h1 { font: 800 19mm/1 "Shantell Sans Variable"; } .cover p { font-size: 5mm; line-height: 1.45; max-width: 140mm; margin-top: 6mm; } .cover svg { height: auto; width: 174mm; }
+.idx h1 { font: 700 9mm "Shantell Sans Variable"; margin: 4mm 0 5mm; } .idx { font-size: 3.8mm; } .idx h2 { font: 700 4.4mm "Shantell Sans Variable"; margin: 2.8mm 0 .4mm; } .idx div { display: flex; border-bottom: .2mm dotted #8a949e; padding: .5mm 0; } .idx div span { flex: 1; }
+.how { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6mm; margin-bottom: 4mm; } .how b { font-family: "Shantell Sans Variable"; display: block; font-size: 5mm; }
+</style>
+</head>
+<body><script type="module" src="/src/sheet.js"></script></body>
+</html>

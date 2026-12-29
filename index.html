@@ -1,33 +1,19 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Inkwell Apprentice</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
-    <style>
-      body {
-        background-color: #111827; /* bg-gray-900 */
-      }
-    </style>
-  <script type="importmap">
-{
-  "imports": {
-    "react": "https://aistudiocdn.com/react@^19.2.0",
-    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
-    "react/": "https://aistudiocdn.com/react@^19.2.0/",
-    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.29.0"
-  }
-}
-</script>
-<link rel="stylesheet" href="/index.css">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Inkwell Apprentice</title>
+  <meta name="claude:search" content="An interactive pen and ink drawing course. 25 lessons with animated drawings, tracing pads and a movable lamp teach hatching, cross-hatching, stippling, texture, perspective and finished drawings. Every lesson has a printable practice PDF. Looks like white paper taped to a green cutting mat.">
+  <meta name="description" content="Learn black ink pen drawing in 25 animated lessons, each with a printable practice page.">
+  <meta name="theme-color" content="#1f6b5d">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M11 4h10v5l5 6v11a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V15l5-6z' fill='%23fff' stroke='%2315182b' stroke-width='2'/%3E%3Cpath d='M7 18h18v8a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2z' fill='%2315182b'/%3E%3Crect x='10' y='2' width='12' height='5' rx='1' fill='%23ffc93c' stroke='%2315182b' stroke-width='2'/%3E%3C/svg%3E">
+  <script>try { if (localStorage.getItem('ink:night') === '1') document.documentElement.dataset.theme = 'night'; } catch (e) {}</script>
 </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/index.tsx"></script>
-  </body>
+<body>
+  <div id="app"></div>
+  <div id="print"></div>
+  <noscript>This course draws its lessons with JavaScript. Please turn it on to continue.</noscript>
+  <script type="module" src="/src/app.js"></script>
+</body>
 </html>

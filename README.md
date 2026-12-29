@@ -1,18 +1,47 @@
+# Inkwell Apprentice
 
-# Run and deploy your AI Studio app
+A pen and ink drawing course in 25 lessons. Every picture is drawn live, stroke by stroke, and every lesson ends with a practice PDF to print and draw on.
 
-This contains everything you need to run your app locally.
+![The first lesson](docs/lesson.png)
 
-View your app in AI Studio: https://ai.studio/apps/drive/1Y5PUVjwC1qUWB6ceFjKWatLYcujXB-N-
+## What is in it
 
-## Run Locally
+| Part | Lessons |
+|---|---|
+| Pen in hand | Your pen and your page, confident lines, curves and ellipses |
+| Learning to see | Big shapes, contour drawing, drawing the gaps |
+| Light and tone | The value scale, where light falls |
+| Five ways to shade | Hatching, cross-hatching, lines that hug the form, stippling, scribble |
+| Line and texture | Line weight, wood brick and stone, fur and feathers, glass and metal |
+| Space | One-point perspective, near and far, composition |
+| Finished drawings | Flowers, trees and water, an old cottage, an owl, your own style |
 
-**Prerequisites:**  Node.js
+- **Animated steps.** Play, pause and redraw each one. Arrow keys change step, R redraws, Space pauses.
+- **Your turn.** Draw on screen with a mouse, finger or stylus. Tracing pads score how close you stayed; tone pads measure how dark your shading is.
+- **Light lab.** Drag a lamp around 12 objects in 6 shading styles, then print the result as a practice page.
+- **Practice pages.** 25 lesson PDFs (36 A4 pages) and one full workbook with a cover.
 
+Progress stays in the browser. There are no accounts, API keys or servers.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
-# inkwell-apprentice
+## Run it
+
+```bash
+npm install
+npm run dev       # work on it
+npm run build     # static site in dist/, host it anywhere
+npm test          # every step and page draws, stays on the paper, and matches its saved files
+```
+
+After changing a drawing, run `npm run steps`. After changing a practice page, run `npx vite --port 5199` and, in a second terminal, `npm run practice` (needs Python, Playwright, Pillow, Chrome and poppler-utils).
+
+## How it works
+
+There are no image files in the lessons. `src/form.js` models each object as a 3D shape, works out where the light falls, and turns that into pen strokes. `src/ink.js` gives strokes their wobble and swell, plays them on a canvas and writes the same strokes as vectors for the PDFs. `src/kit.js` holds the textures, plants, birds and buildings. The lessons themselves are in `src/lessons/`.
+
+## Credits
+
+The lesson layout is inspired by [Well-Kept Secrets](https://well-kept-secrets.vercel.app/). Fonts: Shantell Sans and Atkinson Hyperlegible Next, both under the SIL Open Font License.
+
+## Licence
+
+Open source under the [MIT licence](LICENSE), practice pages included. Use it, change it, print it for your class. Fixes and new lessons are welcome as pull requests: a lesson is one object in `src/lessons/`, and `npm test` tells you if a drawing leaves the page.
