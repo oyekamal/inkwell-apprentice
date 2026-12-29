@@ -2,6 +2,8 @@
 
 A pen and ink drawing course in 25 lessons. Every picture is drawn live, stroke by stroke, and every lesson ends with a practice PDF to print and draw on.
 
+**Try it: [inkwell-apprentice.vercel.app](https://inkwell-apprentice.vercel.app/)**
+
 ![The first lesson](docs/lesson.png)
 
 ## What is in it
