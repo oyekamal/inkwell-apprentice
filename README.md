@@ -42,6 +42,10 @@ There are no image files in the lessons. `src/form.js` models each object as a 3
 
 The lesson layout is inspired by [Well-Kept Secrets](https://well-kept-secrets.vercel.app/). Fonts: Shantell Sans and Atkinson Hyperlegible Next, both under the SIL Open Font License.
 
+## Made by
+
+Kamal: [Portfolio](https://oykamal.netlify.app) · [GitHub](https://github.com/oyekamal) · [LinkedIn](https://www.linkedin.com/in/oykamal/) · [Instagram](https://www.instagram.com/oykamal/) · [YouTube](https://www.youtube.com/@oykamal) · [X](https://x.com/oykamal)
+
 ## Licence
 
 Open source under the [MIT licence](LICENSE), practice pages included. Use it, change it, print it for your class. Fixes and new lessons are welcome as pull requests: a lesson is one object in `src/lessons/`, and `npm test` tells you if a drawing leaves the page.

@@ -16,8 +16,13 @@ let lesson = LESSONS[0], step = 0, view = 'learn', stage;
 
 const I = { // small line icons
   menu: '<path d="M4 7h16M4 12h16M4 17h16"/>', check: '<path d="M5 13l5 5 9-11"/>', down: '<path d="M12 4v11m-5-5l5 5 5-5M5 20h14"/>', replay: '<path d="M5 12a7 7 0 1 0 2.2-5.1M5 4v4h4"/>', pause: '<path d="M9 5v14M15 5v14"/>', play: '<path d="M8 5l11 7-11 7z"/>', left: '<path d="M14 6l-6 6 6 6"/>', right: '<path d="M10 6l6 6-6 6"/>', chev: '<path d="M9 6l6 6-6 6"/>', moon: '<path d="M19 14.5A7.5 7.5 0 0 1 9.5 5a7.5 7.5 0 1 0 9.5 9.5z"/>', undo: '<path d="M8 9H15a4.5 4.5 0 0 1 0 9H8M8 9l3.5-3.5M8 9l3.5 3.5"/>', wipe: '<path d="M6 7h12M9 7V5h6v2M8 7l1 12h6l1-12"/>', print: '<path d="M7 9V4h10v5M7 17H4v-7h16v7h-3M7 14h10v6H7z"/>',
+  site: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18 5-5 5-13 0-18"/>', github: '<path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3.1-.4 6.4-1.5 6.4-7a5.4 5.4 0 0 0-1.5-3.8 5 5 0 0 0-.1-3.8s-1.2-.3-3.9 1.5a13 13 0 0 0-7 0C6.3.6 5.1.9 5.1.9A5 5 0 0 0 5 4.7a5.4 5.4 0 0 0-1.5 3.8c0 5.4 3.3 6.6 6.4 7A3.4 3.4 0 0 0 9 18.1V22"/>', linkedin: '<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v6M12 17v-6m0 2.5a2.5 2.5 0 0 1 5 0V17M8 7.5v.1"/>', instagram: '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7v.1"/>', youtube: '<rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z"/>', x: '<path d="M4 4h4l12 16h-4zM4 20l6.5-7M20 4l-6.5 7"/>',
 };
 const icon = n => `<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${I[n]}</svg>`;
+const MADE_BY = [ // Kamal's own published profiles
+  ['site', "Kamal's portfolio", 'https://oykamal.netlify.app'], ['github', 'Kamal on GitHub', 'https://github.com/oyekamal'], ['linkedin', 'Kamal on LinkedIn', 'https://www.linkedin.com/in/oykamal/'],
+  ['instagram', 'Kamal on Instagram', 'https://www.instagram.com/oykamal/'], ['youtube', 'Kamal on YouTube', 'https://www.youtube.com/@oykamal'], ['x', 'Kamal on X', 'https://x.com/oykamal'],
+];
 const bottle = `<svg class="bottle" viewBox="0 0 48 56" aria-hidden="true"><defs><clipPath id="bot"><path d="M17 14h14v5l10 9v20a4 4 0 0 1-4 4H11a4 4 0 0 1-4-4V28l10-9z"/></clipPath></defs><g clip-path="url(#bot)"><rect x="0" y="0" width="48" height="56" class="glass"/><path class="level" d="M-24 0q6-3 12 0t12 0 12 0 12 0 12 0 12 0 12 0V60H-24z"/></g><path d="M17 14h14v5l10 9v20a4 4 0 0 1-4 4H11a4 4 0 0 1-4-4V28l10-9z" class="edge"/><rect x="14" y="5" width="20" height="9" rx="2" class="cap"/></svg>`;
 
 $('#app').innerHTML = `
@@ -27,7 +32,7 @@ $('#app').innerHTML = `
   <nav aria-label="Main">${[['learn', 'Lessons'], ['lab', 'Light lab'], ['pages', 'Practice pages']].map(([k, t]) => `<a href="#${k === 'learn' ? '' : k}" data-view="${k}">${t}</a>`).join('')}</nav>
   <button class="icon-btn" id="night" aria-label="Night mode" aria-pressed="false">${icon('moon')}</button>
 </header>
-<aside id="tree" aria-label="Lessons"><div class="mods"></div><div class="progress">${bottle}<div><b></b><span></span></div></div></aside>
+<aside id="tree" aria-label="Lessons"><div class="mods"></div><div class="progress">${bottle}<div><b></b><span></span></div></div><div class="made"><p>Made by Kamal</p><ul>${MADE_BY.map(([i, t, u]) => `<li><a href="${u}" target="_blank" rel="noopener" aria-label="${t}" title="${t}">${icon(i)}</a></li>`).join('')}</ul></div></aside>
 <div id="shade"></div>
 <main>
   <div class="learn">
