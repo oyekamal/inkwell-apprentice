@@ -46,7 +46,7 @@ The lesson layout is inspired by [Well-Kept Secrets](https://well-kept-secrets.v
 
 ## Made by
 
-Kamal: [Portfolio](https://oykamal.netlify.app) · [GitHub](https://github.com/oyekamal) · [LinkedIn](https://www.linkedin.com/in/oykamal/) · [Instagram](https://www.instagram.com/oykamal/) · [YouTube](https://www.youtube.com/@oykamal) · [X](https://x.com/oykamal)
+Kamal: [Portfolio](https://oykamal.com) · [GitHub](https://github.com/oyekamal) · [LinkedIn](https://www.linkedin.com/in/oykamal/) · [Instagram](https://www.instagram.com/oykamal/) · [YouTube](https://www.youtube.com/@oykamal) · [X](https://x.com/oykamal)
 
 ## Licence
 

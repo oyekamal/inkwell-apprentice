@@ -20,7 +20,7 @@ const I = { // small line icons
 };
 const icon = n => `<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${I[n]}</svg>`;
 const MADE_BY = [ // Kamal's own published profiles
-  ['site', "Kamal's portfolio", 'https://oykamal.netlify.app'], ['github', 'Kamal on GitHub', 'https://github.com/oyekamal'], ['linkedin', 'Kamal on LinkedIn', 'https://www.linkedin.com/in/oykamal/'],
+  ['site', "Kamal's portfolio", 'https://oykamal.com'], ['github', 'Kamal on GitHub', 'https://github.com/oyekamal'], ['linkedin', 'Kamal on LinkedIn', 'https://www.linkedin.com/in/oykamal/'],
   ['instagram', 'Kamal on Instagram', 'https://www.instagram.com/oykamal/'], ['youtube', 'Kamal on YouTube', 'https://www.youtube.com/@oykamal'], ['x', 'Kamal on X', 'https://x.com/oykamal'],
 ];
 const bottle = `<svg class="bottle" viewBox="0 0 48 56" aria-hidden="true"><defs><clipPath id="bot"><path d="M17 14h14v5l10 9v20a4 4 0 0 1-4 4H11a4 4 0 0 1-4-4V28l10-9z"/></clipPath></defs><g clip-path="url(#bot)"><rect x="0" y="0" width="48" height="56" class="glass"/><path class="level" d="M-24 0q6-3 12 0t12 0 12 0 12 0 12 0 12 0 12 0V60H-24z"/></g><path d="M17 14h14v5l10 9v20a4 4 0 0 1-4 4H11a4 4 0 0 1-4-4V28l10-9z" class="edge"/><rect x="14" y="5" width="20" height="9" rx="2" class="cap"/></svg>`;
